@@ -372,6 +372,8 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + 76px)}
 }
 .time-row{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:.8rem;color:var(--ink-faint)}
 .pf-controls{display:flex;align-items:center;justify-content:center;gap:26px;margin:16px 0 6px}
+.pf-controls .pbtn.ghost{width:44px;height:44px}
+.pf-controls .pbtn.ghost .ico-svg{width:21px;height:21px}
 .pbtn{
   background:var(--accent);color:#fff;border:none;border-radius:50%;
   width:52px;height:52px;cursor:pointer;flex:none;

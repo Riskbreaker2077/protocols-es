@@ -829,6 +829,15 @@ document.addEventListener('DOMContentLoaded', function(){
     $('pmPlay').addEventListener('click', function(e){ e.stopPropagation(); togglePlay(); });
     $('nextBtn').addEventListener('click', nextTrack);
     $('prevBtn').addEventListener('click', prevTrack);
+    // saltos de ±15 segundos
+    function skip15(delta){
+      var a = ensureAudio();
+      if (!isFinite(a.duration) || a.duration <= 0) return;
+      a.currentTime = Math.max(0, Math.min(a.duration - 0.5, a.currentTime + delta));
+    }
+    var b15 = $('back15Btn'), f15 = $('fwd15Btn');
+    if (b15) b15.addEventListener('click', function(){ skip15(-15); });
+    if (f15) f15.addEventListener('click', function(){ skip15(15); });
     $('speedBtn').addEventListener('click', function(){
       speedIdx = (speedIdx + 1) % SPEEDS.length;
       var rate = SPEEDS[speedIdx];
