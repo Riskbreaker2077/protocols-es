@@ -28,6 +28,8 @@
   --cover-blue:#00ade9;
   --font-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
+/* Sin velo azul del navegador al oprimir (tap highlight en móvil) */
+*{-webkit-tap-highlight-color:transparent}
 [data-theme="dark"]{
   --bg:#0c161c;
   --surface:#14232c;
